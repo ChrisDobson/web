@@ -78,7 +78,9 @@ I connected with Mike on Instagram. He is also on [Bluesky.](https://bsky.app/pr
 
 On this page, I will share all upcoming open life drawing and portrait sessions where I will be the model:
 
-[8 December, 6.30-8PM: 4bid gallery, Overtoom 301, Amsterdam](https://www.meetup.com/life-drawing-amsterdam-4bid-gallery-ot301/)
+[10 December, 7.30-10PM: The Art Café, Waterlooplein 6F, Amsterdam](https://www.theartcafe.nl/workshops/model-painting-dec))
+
+[19 January, 6.30-8PM: 4bid gallery, Overtoom 301, Amsterdam](https://www.meetup.com/life-drawing-amsterdam-4bid-gallery-ot301/)
 
 [Anytime: Through YourCityBuddy, you can hire me as your personal tour guide in Amsterdam! This includes the option to draw me.](https://www.yourcitybuddy.com/en/experiences/amsterdam-an-art-models-guide-to-amsterdam)
 
